@@ -1,0 +1,4 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/eye_enabled" android:state_checked="true"/>
+    <item android:drawable="@drawable/eye_white"/>
+</selector>

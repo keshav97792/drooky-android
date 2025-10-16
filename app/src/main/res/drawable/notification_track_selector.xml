@@ -1,0 +1,17 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Track color when unchecked -->
+    <item android:state_checked="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/grey1" /> <!-- Track color when unchecked -->
+            <corners android:radius="100dp" />
+        </shape>
+    </item>
+
+    <!-- Track color when checked -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/green" /> <!-- Track color when checked -->
+            <corners android:radius="100dp" />
+        </shape>
+    </item>
+</selector>

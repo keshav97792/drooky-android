@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "396827264137",
+    "project_id": "drooky-customer-app",
+    "storage_bucket": "drooky-customer-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396827264137:android:40a76b357241c90507b258",
+        "android_client_info": {
+          "package_name": "com.live.drooky"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4efH7EqZOyzI-xit_1S4qFyqLIj1u3w0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

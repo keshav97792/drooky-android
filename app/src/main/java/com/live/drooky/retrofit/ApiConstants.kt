@@ -1,0 +1,65 @@
+package com.live.drooky.retrofit
+
+object ApiConstants {
+
+    const val BASE_URL = "https://drooky.app/api/"
+    const val IMAGE_BASE_URL = "https://drooky.app/images/users/"
+    const val IMAGE_CHAT_URL = "https://drooky.app/images/"
+    const val SOCKET_BASE_URL = "https://drooky.app/"
+
+    /*const val BASE_URL = "https://devapi.drooky.app/api/"
+    const val IMAGE_BASE_URL = "https://devapi.drooky.app/images/users/"
+    const val IMAGE_CHAT_URL = "https://devapi.drooky.app/images/"
+    const val SOCKET_BASE_URL = "https://devapi.drooky.app/"*/
+
+    const val SECRET_KEY = "secret_key_taxiapp@123@"
+    const val PUBLISH_KEY = "publish_key_taxiapp@123@"
+    const val LOCALE = "en"
+
+    const val SIGNUP = "signup"
+    const val LOGIN = "login"
+    const val VERIFICATION = "verification"
+    const val RESEND_OTP = "resend_otp"
+    const val FORGOT_PASSWORD = "forgot_password"
+    const val NEARBY_SUPPLIERS = "nearby_suppliers"
+    const val TERMS_CONDITION = "termCondition"
+    const val DATA_PROTECTION = "data_protection"
+    const val ADD_ADDRESS = "add_address"
+    const val GET_ADDRESS = "get_address"
+    const val EDIT_ADDRESS = "edit_address"
+    const val EDIT_PROFILE = "edit_profile"
+    const val UPDATE_LOCATION = "update_location"
+    const val DELETE_ACCOUNT = "deleteAccount"
+    const val LOGOUT = "logout"
+    const val IMPRESSION = "impressum"
+    const val CHANGE_PASSWORD = "change_password"
+    const val BOOKING_BY_ID = "booking_by_id"
+    const val BOOKING_HISTORY = "booking_history"
+    const val CANCEL_BOOKING = "cancel_booking"
+    const val RATE_BOOKING = "rate_booking"
+    const val UPDATE_BOOKING_STATUS = "update_booking_status"
+    const val GET_MY_JOBS = "get_my_jobs"
+    const val FILAMENT_LIST = "filament_list"
+    const val GET_PRICE = "get_price"
+    const val CALCULATE_TIME = "calculate_time"
+    const val CREATE_BOOKING = "create_booking"
+    const val STRIPE_PAYMENT_CREATE = "stripe_payment_create"
+    const val VALIDATE_VOUCHER = "validate_voucher"
+    const val CATEGORY_LIST = "category_list"
+    const val LIBRARY_ITEMS= "library_itmes"
+    const val LIBRARY_ITEMS_USER= "library_itmes_user"
+    const val LIKE_LIBRARY= "like_library"
+    const val LIBRARY_DETAIL= "library_detail"
+    const val ADD_TO_CART= "add_to_cart"
+    const val CART_LIST= "cart_list"
+    const val LIKE_LIST= "list_like_library"
+    const val DELETE_CART= "delete_cart"
+    const val CLEAR_CART= "clear_cart"
+    const val PLACE_ORDER= "place_order"
+    const val ORDER_PAYMENT= "order_payment"
+    const val CONFIRM_ORDER= "confirm_order"
+    const val GET_KEYS= "get_keys"
+
+    var screenType = 0
+
+}

@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/app_color"
+    android:paddingBottom="@dimen/_10sdp"
+    android:layout_height="wrap_content">
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llMainOrder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:padding="@dimen/_12sdp"
+        android:orientation="vertical"
+        android:background="@drawable/edittext_bg_rectangle"
+        android:layout_marginHorizontal="@dimen/_4sdp"
+        android:layout_marginTop="@dimen/_8sdp">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvOrderNo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:fontFamily="@font/inter_medium"
+            android:text="Order Number: FDM20240914BA116"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_13sdp" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:fontFamily="@font/inter_regular"
+            android:text="Order Type: FDM"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:textColor="@color/text_color_grey"
+            android:textSize="@dimen/_12sdp"
+            />
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="@dimen/_3sdp"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvViewPrintDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter_regular"
+                android:text="@string/view_print_details"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9sdp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+              android:id="@+id/tvViewModel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:gravity="end"
+                android:fontFamily="@font/inter_regular"
+                android:text="@string/view_model"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9sdp"
+                />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/border_color"
+            android:layout_marginTop="@dimen/_8sdp"
+            />
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="@dimen/_3sdp"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:orientation="horizontal"
+            >
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvOrderDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter_regular"
+                android:text="Order Date: 2024-09-28"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_9sdp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:gravity="end"
+                android:paddingHorizontal="@dimen/_10sdp"
+                android:paddingVertical="@dimen/_4sdp"
+                android:background="@drawable/edittext_bg_rectangle"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/cancelled"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9sdp"
+                />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/border_color"
+            android:layout_marginTop="@dimen/_8sdp"
+            />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvSupplierOrganization"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:layout_weight="1"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:fontFamily="@font/inter_regular"
+            android:text="great"
+            android:textColor="@color/text_color_grey"
+            android:textSize="@dimen/_9sdp"
+            />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/border_color"
+            android:layout_marginTop="@dimen/_8sdp"
+            />
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="@dimen/_3sdp"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:orientation="horizontal"
+            >
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvCourier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter_regular"
+                android:text="--"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_9sdp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvTracking"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:gravity="end"
+                android:fontFamily="@font/inter_medium"
+                android:text="--"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_9sdp"
+                />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/border_color"
+            android:layout_marginTop="@dimen/_8sdp"
+            />
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="@dimen/_3sdp"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:orientation="horizontal"
+            >
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvQuantity"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter_regular"
+                android:text="Quantity: x1"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_11sdp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:gravity="end"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/order_total"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_11sdp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvOrderTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:gravity="end"
+                android:fontFamily="@font/inter_medium"
+                android:text="€11.69"
+                android:textColor="@color/red"
+                android:textSize="@dimen/_11sdp"
+                />
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/border_color"
+            android:layout_marginTop="@dimen/_8sdp"
+            />
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llInProgressChatCancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:paddingVertical="@dimen/_3sdp"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvChat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:background="@drawable/edittext_bg_rectangle"
+                android:fontFamily="@font/inter_medium"
+                android:paddingVertical="@dimen/_5sdp"
+                android:layout_gravity="center"
+                android:text="@string/chat"
+                android:gravity="center"
+                android:layout_marginStart="@dimen/_20sdp"
+                android:layout_marginEnd="@dimen/_12sdp"
+                android:layout_weight="1"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_9sdp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvCancelOrder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:layout_marginStart="@dimen/_12sdp"
+                android:layout_marginEnd="@dimen/_20sdp"
+                android:gravity="center"
+                android:layout_weight="1"
+                android:paddingVertical="@dimen/_5sdp"
+                android:background="@drawable/edittext_bg_rectangle"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/cancel_order"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_9sdp"
+                />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llReOrderPrint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="@dimen/_3sdp"
+            android:visibility="gone"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter_regular"
+                android:text="@string/view_cancel_summary"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_9sdp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:gravity="end"
+                android:paddingHorizontal="@dimen/_13sdp"
+                android:paddingVertical="@dimen/_5sdp"
+                android:background="@drawable/edittext_bg_rectangle"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/re_order_print"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_9sdp"
+                />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llOrderViewRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="visible"
+            android:paddingVertical="@dimen/_3sdp"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:orientation="horizontal"
+            >
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:background="@drawable/edittext_bg_rectangle"
+                android:fontFamily="@font/inter_medium"
+                android:paddingHorizontal="@dimen/_15sdp"
+                android:paddingVertical="@dimen/_5sdp"
+                android:layout_gravity="center"
+                android:layout_marginEnd="@dimen/_8sdp"
+                android:text="@string/order_again"
+                android:textColor="@color/text_color_grey"
+                android:textSize="@dimen/_9sdp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/viewRating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:gravity="end"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:paddingHorizontal="@dimen/_15sdp"
+                android:paddingVertical="@dimen/_5sdp"
+                android:backgroundTint="@color/red"
+                android:background="@drawable/edittext_bg_rectangle"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/view_rating"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9sdp"
+                />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llShipmentReceived"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:paddingVertical="@dimen/_3sdp"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:orientation="horizontal"
+            >
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/viewShipment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:gravity="end"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:paddingHorizontal="@dimen/_15sdp"
+                android:paddingVertical="@dimen/_5sdp"
+                android:backgroundTint="@color/red"
+                android:background="@drawable/edittext_bg_rectangle"
+                android:fontFamily="@font/inter_medium"
+                android:text="Shipment Received"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9sdp"
+                />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

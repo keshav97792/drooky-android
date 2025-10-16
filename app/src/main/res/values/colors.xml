@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_color">#1A1A1A</color>
+    <color name="edittext_bg_color">#424353</color>
+    <color name="text_color_grey">#98989F</color>
+    <color name="red">#D83232</color>
+    <color name="red1">#F23D3D</color>
+    <color name="green">#4CAF50</color>
+    <color name="grey1">#80848484</color>
+    <color name="grey2">#4D848484</color>
+    <color name="textfield_bg">#2D2D35</color>
+    <color name="yellow">#FFC107</color>
+    <color name="blue">#2196F3</color>
+    <color name="bg_transparent">#CC41434B</color>
+    <color name="top_bg_color">#CC565862</color>
+    <color name="border_color">#98989F</color>
+    <color name="card_back_color">#D6FCE4</color>
+    <color name="card_cat_color">#303032</color>
+    <color name="card_selected_color">#565562</color>
+    <color name="unelected_text_color">#808080</color>
+    <color name="cart_back_color">#212121</color>
+    <color name="cart_inside_back_color">#2C2C2E</color>
+    <color name="bg_color">#2D2E32</color>
+    <color name="dim_color">#2E2E36</color>
+    <color name="card_back_detail_color">#3C3C46</color>
+    <color name="unlikeColor">#808080</color>
+
+</resources>
